@@ -1,0 +1,27 @@
+kind = "web"
+previewPath = "/"
+title = "MailTrace"
+version = "1.0.0"
+id = "artifacts/mailtrace"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 22685
+
+[services.development]
+run = "pnpm --filter @workspace/mailtrace run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/mailtrace", "run", "build" ]
+serve = "static"
+publicDir = "artifacts/mailtrace/dist/public"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "22685"
+BASE_PATH = "/"

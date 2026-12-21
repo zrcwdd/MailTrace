@@ -7,9 +7,8 @@
 
 ![MailTrace hero](attached_assets/mailtrace-hero.png)
 
-> **Status:** the application source (`artifacts/`) is not in this repository. The
-> original upload left it out, and the hosted demo is offline. The design below
-> describes the app as built; the run instructions need that folder to work.
+> **Status:** a hackathon prototype. The hosted demo is offline; the app runs locally
+> with your own Gemini API key.
 
 Featured project at the Kanz AI Hackathon. I wrote the product specification and
 directed the build, which was implemented with Replit's AI agent.
@@ -142,6 +141,8 @@ PORT=22685 BASE_PATH=/ \
   pnpm --filter @workspace/mailtrace run dev
 ```
 
+Then open <http://localhost:22685>. The page passes `/api` requests to port 8080; set `API_URL` to use another address.
+
 In Replit, the configured artifact workflows provide the expected ports and route the frontend's `/api` requests to the API artifact.
 
 ## API
@@ -204,7 +205,8 @@ Similarly, a DMARC policy of `p=none` is interpreted as monitoring-only, not enf
 
 ```bash
 pnpm run typecheck
-pnpm run build
+PORT=22685 BASE_PATH=/ pnpm run build
+node artifacts/api-server/test-dns.mjs   # live DNS checks, no key needed
 ```
 
 ## License
