@@ -149,6 +149,8 @@ PORT=22685 BASE_PATH=/ \
 
 Then open <http://localhost:22685>. The page passes `/api` requests to port 8080; set `API_URL` to use another address.
 
+**Don't paste private or real emails into this demo.** On Gemini's free tier, Google may use what you type.
+
 In Replit, the configured artifact workflows provide the expected ports and route the frontend's `/api` requests to the API artifact.
 
 ## API

@@ -135,12 +135,16 @@ function Main() {
               </Label>
               <Textarea
                 id="symptom"
+                aria-describedby="symptom-note"
                 placeholder="e.g. Our emails are going to spam"
                 className="bg-white border-input focus-visible:ring-primary focus-visible:border-primary h-24 text-base shadow-sm"
                 value={symptom}
                 onChange={(e) => setSymptom(e.target.value)}
                 disabled={diagnoseMutation.isPending}
               />
+              <p id="symptom-note" className="text-sm text-muted-foreground">
+                Don't paste private or real emails into this demo. Google may use what you type.
+              </p>
             </div>
             <div className="space-y-2">
               <Label htmlFor="domain" className="text-sm font-medium text-foreground">
