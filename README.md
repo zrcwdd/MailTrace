@@ -2,11 +2,17 @@
 
 > An agentic AI email and DNS diagnostic tool that turns a vague deliverability problem into an evidence-backed troubleshooting trace.
 
-[![Live demo](https://img.shields.io/badge/demo-live-1c7293?style=flat-square)](https://mail-trace--zrcwdd.replit.app)
 [![Built with TypeScript](https://img.shields.io/badge/built%20with-TypeScript-3178c6?style=flat-square&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![Powered by Gemini](https://img.shields.io/badge/powered%20by-Gemini-4285f4?style=flat-square&logo=google&logoColor=white)](https://ai.google.dev/)
 
 ![MailTrace hero](attached_assets/mailtrace-hero.png)
+
+> **Status:** the application source (`artifacts/`) is not in this repository. The
+> original upload left it out, and the hosted demo is offline. The design below
+> describes the app as built; the run instructions need that folder to work.
+
+Featured project at the Kanz AI Hackathon. I wrote the product specification and
+directed the build, which was implemented with Replit's AI agent.
 
 ## What it does
 
@@ -201,10 +207,6 @@ pnpm run typecheck
 pnpm run build
 ```
 
-## Live demo
-
-Try the deployed app at **[mail-trace--zrcwdd.replit.app](https://mail-trace--zrcwdd.replit.app)**.
-
 ## License
 
-MIT
+MIT, see [LICENSE](LICENSE).
