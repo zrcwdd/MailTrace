@@ -17,6 +17,8 @@ directed the build, which was implemented with Replit's AI agent.
 
 Watch the walkthrough on my hackathon portfolio page: [ka.nz/ai/ibrahimismail](https://ka.nz/ai/ibrahimismail)
 
+Rated Gold by the Kanz AI Hackathon 2026 AI judge (top of four tiers: Gold, Silver, Bronze, Participant).
+
 ## What it does
 
 MailTrace helps diagnose problems such as:
