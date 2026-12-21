@@ -13,6 +13,10 @@
 Featured project at the Kanz AI Hackathon. I wrote the product specification and
 directed the build, which was implemented with Replit's AI agent.
 
+## Demo video
+
+Watch the walkthrough on my hackathon portfolio page: [ka.nz/ai/ibrahimismail](https://ka.nz/ai/ibrahimismail)
+
 ## What it does
 
 MailTrace helps diagnose problems such as:
